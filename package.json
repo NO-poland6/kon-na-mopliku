@@ -1,0 +1,17 @@
+{
+  "name": "kon-na-mopliku",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Koń na mopliku — retro gra arcade w przeglądarce (canvas + Web Audio, bez zależności w runtime poza Reactem).",
+  "scripts": {
+    "build": "esbuild src/main.tsx --bundle --minify --target=es2019 --outfile=game.js --alias:grok/canvas=./src/kit.tsx --jsx=automatic --define:process.env.NODE_ENV=\\\"production\\\"",
+    "serve": "python3 -m http.server 8080"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.21.0"
+  }
+}
